@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="tictacto/tictacto.vcxproj" Id="35af1010-55cd-4002-bf9a-0657d3f9e0f6" />
+</Solution>
